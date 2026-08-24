@@ -1,0 +1,8 @@
+{
+  "name": "SolarPower Society",
+  "description": "Clean Energy for a Brighter Society - Sustainable solar power investment solutions, 5% daily ROI, Fixed Deposit plans, 12-level referral network, and real-time compounding calculator across India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
